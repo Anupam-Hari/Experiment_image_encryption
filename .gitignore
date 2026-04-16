@@ -1,0 +1,7 @@
+venv/
+experiments/
+results/
+__pycache__/
+*.pyc
+main.py
+test_images/
